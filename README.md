@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,postgres,git,docker,githubactions,js,php,c&perline=8" alt="Python, PostgreSQL, Git, Docker, GitHub Actions, JavaScript, PHP, C" />
+<img src="https://skillicons.dev/icons?i=py,postgres,git,docker,githubactions,c&perline=8" alt="Python, PostgreSQL, Git, Docker, GitHub Actions, C" />
 
 <br /><br />
 
